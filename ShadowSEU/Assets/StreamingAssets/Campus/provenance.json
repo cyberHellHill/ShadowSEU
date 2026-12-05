@@ -1,0 +1,20 @@
+{
+  "format": "SSEUCMP1",
+  "revision": 10,
+  "chairs": 1256,
+  "new_plane_trees": 8,
+  "raked_gallery_rows": 5,
+  "mesh_batches": 192,
+  "vertices": 2477856,
+  "sha256": "22b342076ed7d736adc4ce31cb473bfc86233a88d232bff65d83bc83e292a719",
+  "basis": "Photo/map-informed approximation; no surveyed dimensions except existing hall 34m height",
+  "sources": [
+    "https://splgwh.seu.edu.cn/2019/0923/c25044a287192/page.htm",
+    "https://nci.seu.edu.cn/jdjt/list.htm",
+    "https://arch.seu.edu.cn/2026/0506/c66452a566644/page.htm",
+    "https://splgwh.seu.edu.cn/2021/0426/c25044a369498/page.htm",
+    "https://splgwh.seu.edu.cn/2021/0426/c25044a369509/page.htm"
+  ],
+  "photographs_included": false,
+  "original_geometry": true
+}

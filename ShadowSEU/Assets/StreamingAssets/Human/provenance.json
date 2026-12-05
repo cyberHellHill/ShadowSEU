@@ -1,0 +1,40 @@
+{
+  "source": "https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data/3dobjs",
+  "license": "CC0-1.0",
+  "source_copyright": "2020 Data Collection AB, Joel Palmius, Jonas Hauquier",
+  "derived_parts": [
+    {
+      "name": "Head",
+      "vertices": 4511,
+      "triangles": 8960
+    },
+    {
+      "name": "Hair",
+      "vertices": 189,
+      "triangles": 324
+    },
+    {
+      "name": "HandLeft",
+      "vertices": 1656,
+      "triangles": 3284
+    },
+    {
+      "name": "HandRight",
+      "vertices": 1656,
+      "triangles": 3284
+    }
+  ],
+  "sha256": "12724251864dbfe3242c27d59ab1858eca7a070553a099662925c37624abefb3",
+  "eyes": [
+    [
+      -0.0326215,
+      1.6614697,
+      0.10550709999999999
+    ],
+    [
+      0.0326215,
+      1.6614697,
+      0.10550709999999999
+    ]
+  ]
+}
